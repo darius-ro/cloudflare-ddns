@@ -1,0 +1,25 @@
+{
+  "name": "cloudflare-ddns",
+  "version": "1.0.0",
+  "description": "Update records on cloudflare dns",
+  "keywords": [
+    "cloudflare",
+    "ddns"
+  ],
+  "license": "ISC",
+  "author": "yew2362",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon sever.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.6",
+    "dotenv": "^17.3.1",
+    "joi": "^18.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

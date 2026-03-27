@@ -1,0 +1,58 @@
+{
+    "records": [
+        {
+            "type": "A",
+            "domain": "yew.one",
+            "name": "yew.one",
+            "value": "{{ipv4}}"
+        },
+        {
+            "type": "A",
+            "domain": "yew.one",
+            "name": "matrix.yew.one",
+            "value": "{{ipv4}}"
+        },
+        {
+            "type": "A",
+            "domain": "yew.one",
+            "name": "auth.matrix.yew.one",
+            "value": "{{ipv4}}"
+        },
+                {
+            "type": "A",
+            "domain": "yew.one",
+            "name": "auth.yew.one",
+            "value": "{{ipv4}}"
+        },
+        {
+            "type": "A",
+            "domain": "yew.one",
+            "name": "client.matrix.yew.one",
+            "value": "{{ipv4}}"
+        },
+        {
+            "type": "A",
+            "domain": "yew.one",
+            "name": "server.matrix.yew.one",
+            "value": "{{ipv4}}"
+        },
+        {
+            "type": "A",
+            "domain": "yew.one",
+            "name": "federation.matrix.yew.one",
+            "value": "{{ipv4}}"
+        },
+        {
+            "type": "A",
+            "domain": "yew.one",
+            "name": "livekit.yew.one",
+            "value": "{{ipv4}}"
+        },
+        {
+            "type": "A",
+            "domain": "yew.one",
+            "name": "sso.yew.one",
+            "value": "{{ipv4}}"
+        }
+    ]
+}
